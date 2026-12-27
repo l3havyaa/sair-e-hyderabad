@@ -51,6 +51,14 @@ export const spots = [
     tags: ['Picnic', 'Stroll', 'Family'],
   },
   {
+    id: 'osman-sagar-gandipet',
+    name: 'Osman Sagar (Gandipet)',
+    category: 'parks',
+    area: 'Gandipet',
+    vibe: 'The old reservoir on the city\'s western edge, for a quiet drive, a lakeside walk and a big open sky at sunset.',
+    tags: ['Sunset', 'Drive', 'Quiet'],
+  },
+  {
     id: 'necklace-road',
     name: 'Necklace Road',
     category: 'parks',
