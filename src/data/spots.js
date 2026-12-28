@@ -76,6 +76,14 @@ export const spots = [
     tags: ['Irani chai', 'Old City', 'Budget'],
   },
   {
+    id: 'dyu-art-cafe',
+    name: 'Dyu Art Cafe',
+    category: 'cafes',
+    area: 'Kondapur',
+    vibe: 'A cafe in an old house filled with art and plants, made for slow coffee and long chats.',
+    tags: ['Art', 'Coffee', 'Cosy'],
+  },
+  {
     id: 'cafe-niloufer',
     name: 'Cafe Niloufer',
     category: 'cafes',
