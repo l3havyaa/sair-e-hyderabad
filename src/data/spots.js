@@ -182,6 +182,14 @@ export const spots = [
     tags: ['Views', 'Sunset', 'Architecture'],
   },
   {
+    id: 'paigah-tombs',
+    name: 'Paigah Tombs',
+    category: 'heritage',
+    area: 'Pisal Banda, Santoshnagar',
+    vibe: 'A hidden cluster of nobles\' tombs with some of the finest lattice and marble inlay work in the city.',
+    tags: ['Hidden gem', 'Architecture', 'Photos'],
+  },
+  {
     id: 'laad-bazaar',
     name: 'Laad Bazaar',
     category: 'activities',
