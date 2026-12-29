@@ -190,6 +190,14 @@ export const spots = [
     tags: ['Hidden gem', 'Architecture', 'Photos'],
   },
   {
+    id: 'taramati-baradari',
+    name: 'Taramati Baradari',
+    category: 'heritage',
+    area: 'Ibrahim Bagh, Golconda',
+    vibe: 'A Qutb Shahi pavilion on a hillock, said to have echoed with music all the way to Golconda Fort.',
+    tags: ['History', 'Sunset', 'Quiet'],
+  },
+  {
     id: 'laad-bazaar',
     name: 'Laad Bazaar',
     category: 'activities',
