@@ -206,6 +206,14 @@ export const spots = [
     tags: ['History', 'Sunset', 'Quiet'],
   },
   {
+    id: 'falaknuma-palace',
+    name: 'Falaknuma Palace',
+    category: 'heritage',
+    area: 'Falaknuma',
+    vibe: 'The Nizam\'s scorpion-shaped palace on a hill, now a hotel with guided heritage walks and high tea.',
+    tags: ['Royal', 'Nawabi', 'Splurge'],
+  },
+  {
     id: 'laad-bazaar',
     name: 'Laad Bazaar',
     category: 'activities',
