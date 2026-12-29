@@ -116,6 +116,14 @@ export const spots = [
     tags: ['Haleem', 'Old City', 'Iconic'],
   },
   {
+    id: 'gokul-chat',
+    name: 'Gokul Chat',
+    category: 'food',
+    area: 'Koti',
+    vibe: 'The city\'s best-known chaat stop, with crowds out front for pani puri and ragda all evening.',
+    tags: ['Chaat', 'Budget', 'Street food'],
+  },
+  {
     id: 'shah-ghouse-tolichowki',
     name: 'Shah Ghouse',
     category: 'food',
