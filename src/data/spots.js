@@ -100,6 +100,14 @@ export const spots = [
     tags: ['Irani chai', 'Biryani', 'Budget'],
   },
   {
+    id: 'karachi-bakery',
+    name: 'Karachi Bakery',
+    category: 'cafes',
+    area: 'Moazzam Jahi Market',
+    vibe: 'The original shop of the bakery famous for fruit biscuits and dilkhush, the box everyone carries home.',
+    tags: ['Fruit biscuits', 'Iconic', 'Gifts'],
+  },
+  {
     id: 'paradise-secunderabad',
     name: 'Paradise',
     category: 'food',
