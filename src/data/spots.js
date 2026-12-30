@@ -238,6 +238,14 @@ export const spots = [
     tags: ['Temple', 'Morning', 'Local favourite'],
   },
   {
+    id: 'purani-haveli',
+    name: 'Purani Haveli',
+    category: 'heritage',
+    area: 'Dabirpura, Old City',
+    vibe: 'A Nizam-era palace that now holds the Nizam\'s Museum, with gifts, silver and a famously long wardrobe.',
+    tags: ['Museum', 'Nawabi', 'History'],
+  },
+  {
     id: 'laad-bazaar',
     name: 'Laad Bazaar',
     category: 'activities',
