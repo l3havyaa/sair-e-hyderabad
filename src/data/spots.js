@@ -124,6 +124,14 @@ export const spots = [
     tags: ['Chaat', 'Budget', 'Street food'],
   },
   {
+    id: 'shadab-hotel',
+    name: 'Shadab',
+    category: 'food',
+    area: 'Ghansi Bazaar, near Charminar',
+    vibe: 'An Old City favourite for biryani, mutton dishes and haleem in season, always busy at lunch.',
+    tags: ['Biryani', 'Old City', 'Groups'],
+  },
+  {
     id: 'shah-ghouse-tolichowki',
     name: 'Shah Ghouse',
     category: 'food',
