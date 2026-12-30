@@ -238,6 +238,14 @@ export const spots = [
     tags: ['Kids', 'Family', 'Half day'],
   },
   {
+    id: 'wonderla-hyderabad',
+    name: 'Wonderla',
+    category: 'activities',
+    area: 'Raviryal, off the Outer Ring Road',
+    vibe: 'A full day of roller coasters, water rides and wave pools on the edge of the city.',
+    tags: ['Full day', 'Rides', 'Groups'],
+  },
+  {
     id: 'snow-world',
     name: 'Snow World',
     category: 'activities',
