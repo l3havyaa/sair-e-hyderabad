@@ -214,6 +214,14 @@ export const spots = [
     tags: ['Royal', 'Nawabi', 'Splurge'],
   },
   {
+    id: 'chilkur-balaji-temple',
+    name: 'Chilkur Balaji Temple',
+    category: 'heritage',
+    area: 'Chilkur, near Gandipet',
+    vibe: 'The old "visa Balaji" temple by Osman Sagar, where people come to walk their rounds and pray for a visa.',
+    tags: ['Temple', 'Morning', 'Local favourite'],
+  },
+  {
     id: 'laad-bazaar',
     name: 'Laad Bazaar',
     category: 'activities',
