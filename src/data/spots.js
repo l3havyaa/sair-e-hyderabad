@@ -140,6 +140,14 @@ export const spots = [
     tags: ['Biryani', 'Old City', 'Groups'],
   },
   {
+    id: 'ram-ki-bandi',
+    name: 'Ram Ki Bandi',
+    category: 'food',
+    area: 'Nampally',
+    vibe: 'The famous dosa cart that runs from the small hours of the morning, with butter dosas and crowds after a late night out.',
+    tags: ['Dosa', 'Late night', 'Street food'],
+  },
+  {
     id: 'shah-ghouse-tolichowki',
     name: 'Shah Ghouse',
     category: 'food',
