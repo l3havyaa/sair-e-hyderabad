@@ -278,6 +278,14 @@ export const spots = [
     tags: ['Full day', 'Rides', 'Groups'],
   },
   {
+    id: 'sudha-cars-museum',
+    name: 'Sudha Cars Museum',
+    category: 'activities',
+    area: 'Bahadurpura',
+    vibe: 'Handmade cars shaped like burgers, cricket balls, shoes and cakes, each one actually drivable.',
+    tags: ['Quirky', 'Kids', 'Photos'],
+  },
+  {
     id: 'snow-world',
     name: 'Snow World',
     category: 'activities',
