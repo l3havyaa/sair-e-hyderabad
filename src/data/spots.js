@@ -59,6 +59,14 @@ export const spots = [
     tags: ['Sunset', 'Drive', 'Quiet'],
   },
   {
+    id: 'public-gardens',
+    name: 'Public Gardens (Bagh-e-Aam)',
+    category: 'parks',
+    area: 'Nampally',
+    vibe: 'One of the city\'s oldest gardens, with shady lawns around the State Museum and the old Assembly building.',
+    tags: ['Heritage', 'Morning walk', 'Budget'],
+  },
+  {
     id: 'necklace-road',
     name: 'Necklace Road',
     category: 'parks',
