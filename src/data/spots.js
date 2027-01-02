@@ -156,6 +156,14 @@ export const spots = [
     tags: ['Dosa', 'Late night', 'Street food'],
   },
   {
+    id: 'bawarchi-rtc-x-roads',
+    name: 'Bawarchi',
+    category: 'food',
+    area: 'RTC X Roads',
+    vibe: 'A no-frills biryani institution near the cinema halls, packed with families and movie crowds.',
+    tags: ['Biryani', 'Groups', 'Budget'],
+  },
+  {
     id: 'shah-ghouse-tolichowki',
     name: 'Shah Ghouse',
     category: 'food',
