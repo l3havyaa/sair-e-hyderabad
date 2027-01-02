@@ -262,6 +262,14 @@ export const spots = [
     tags: ['Museum', 'Nawabi', 'History'],
   },
   {
+    id: 'moazzam-jahi-market',
+    name: 'Moazzam Jahi Market',
+    category: 'heritage',
+    area: 'Nampally',
+    vibe: 'A stone market from the Nizam\'s time with a clock tower, fruit stalls and old ice cream parlours.',
+    tags: ['Old City', 'Architecture', 'Ice cream'],
+  },
+  {
     id: 'laad-bazaar',
     name: 'Laad Bazaar',
     category: 'activities',
