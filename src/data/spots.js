@@ -326,6 +326,14 @@ export const spots = [
     tags: ['Quirky', 'Kids', 'Photos'],
   },
   {
+    id: 'jalavihar',
+    name: 'Jalavihar',
+    category: 'activities',
+    area: 'Necklace Road',
+    vibe: 'A water park right on Hussain Sagar with slides, a wave pool and rain dance for a hot afternoon.',
+    tags: ['Water park', 'Groups', 'Summer'],
+  },
+  {
     id: 'snow-world',
     name: 'Snow World',
     category: 'activities',
