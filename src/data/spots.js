@@ -116,6 +116,14 @@ export const spots = [
     tags: ['Fruit biscuits', 'Iconic', 'Gifts'],
   },
   {
+    id: 'subhan-bakery',
+    name: 'Subhan Bakery',
+    category: 'cafes',
+    area: 'Nampally',
+    vibe: 'A family bakery loved for its Osmania biscuits and dum ke roat, often sold out by evening.',
+    tags: ['Osmania biscuits', 'Old City', 'Gifts'],
+  },
+  {
     id: 'paradise-secunderabad',
     name: 'Paradise',
     category: 'food',
