@@ -67,6 +67,14 @@ export const spots = [
     tags: ['Heritage', 'Morning walk', 'Budget'],
   },
   {
+    id: 'shamirpet-lake',
+    name: 'Shamirpet Lake',
+    category: 'parks',
+    area: 'Shamirpet',
+    vibe: 'A quiet lake north of the city for an early drive, birdwatching and a picnic by the water.',
+    tags: ['Drive', 'Picnic', 'Sunrise'],
+  },
+  {
     id: 'necklace-road',
     name: 'Necklace Road',
     category: 'parks',
